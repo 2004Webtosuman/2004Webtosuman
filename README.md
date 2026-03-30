@@ -1,13 +1,13 @@
 
 # 💫 Hi, I'm Suman
 
-👨‍🎓 Student
-🚀 Aspiring Web Developer | Future Backend Developer
-🔁 Lifelong Learner
-💬 Ask me about HTML, CSS, JavaScript & Beginner Web Development
-💥 Keep Learning, Keep Building
-💌 How to reach me: [2004sumanmishra@gmail.com](mailto:2004sumanmishra@gmail.com)
-☕ Fun Fact: I learn coding better at night 🌙
+👨‍🎓 BIM Student <br>
+🚀 Aspiring Web Developer | Future Backend Developer <br>
+🔁 Lifelong Learner <br>
+💬 Ask me about HTML, CSS, JavaScript & Beginner Web Development <br>
+💥 Keep Learning, Keep Building <br>
+💌 How to reach me: [2004sumanmishra@gmail.com](mailto:2004sumanmishra@gmail.com) <br>
+☕ Fun Fact: I learn coding better at night 🌙 <br>
 
 ---
 
@@ -16,11 +16,11 @@
 I am passionate about learning web development and building real-world projects.
 Currently, I am focused on improving my frontend and backend skills step by step.
 
-🔭 Learning modern web development
-🌱 Improving JavaScript and backend basics
-📊 Exploring databases and APIs
-🧠 Practicing by building small projects
-🤝 Open to learning & collaborations
+🔭 Learning modern web development <br>
+🌱 Improving JavaScript and backend basics <br>
+📊 Exploring databases and APIs <br>
+🧠 Practicing by building small projects <br>
+🤝 Open to learning & collaborations <br>
 
 ---
 

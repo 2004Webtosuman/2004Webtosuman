@@ -109,6 +109,6 @@ Currently, I am focused on improving my frontend and backend skills step by step
 
 ## 📫 Contact Me
 
-* Email: [your@email.com](mailto:your@email.com)
+* Email: [2004sumanmishra@gmail.com](mailto:2004sumanmishra@gmail.com)
 
 
